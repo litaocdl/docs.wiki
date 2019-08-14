@@ -6,6 +6,7 @@ Welcome to the docs wiki!
 
 https://taotest.cloud.ibm.com/console/
 
+<script>
 function hideRefer(e) {
 var a = e.target;
 if (a && a.tagName !== 'A') a = a.parentNode;
@@ -15,3 +16,5 @@ a.rel = 'noreferrer';
 }
 window.addEventListener('mousedown', hideRefer, true);
 window.addEventListener('keydown', hideRefer, true);
+
+</script>
