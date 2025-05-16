@@ -2,6 +2,8 @@
 
 2. item2 and oh-my-zsh
 
+https://ohmyz.sh/
+
 3. brew install bash
 - make sure bash is v5.0 and above
 
@@ -38,7 +40,17 @@ https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/
 
  - kustomize 
  - sterm
- - kubectx
+ - kubectx https://github.com/ahmetb/kubectx
+ - edit-status https://github.com/ulucinar/kubectl-edit-status
+   
+   ```
+     kubectl krew update
+     kubectl krew install edit-status
+   ```
+
  
 
-8. 
+8. installation tools
+
+- krew  https://krew.sigs.k8s.io/
+https://krew.sigs.k8s.io/docs/user-guide/setup/install/
