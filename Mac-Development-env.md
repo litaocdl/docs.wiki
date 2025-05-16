@@ -54,3 +54,31 @@ https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/
 
 - krew  https://krew.sigs.k8s.io/
 https://krew.sigs.k8s.io/docs/user-guide/setup/install/
+
+
+9. python 
+
+- install pyenv
+https://medium.com/marvelous-mlops/the-rightway-to-install-python-on-a-mac-f3146d9d9a32
+
+brew install pyenv pyenv-virtualenv
+
+```
+eval "$(pyenv init -)"
+if which pyenv-virtualenv-init > /dev/null; then eval "$(pyenv virtualenv-init -)"; fi
+```
+
+- check support python and install one 
+
+pyenv install -l
+pyenv install 3.12.0
+
+- check installed version 
+pyenv versions
+
+- create the virsual env and use
+pyenv virtualenv 3.12.0 py312
+pyenv local py312
+
+- delete the python env
+pyenv virtualenv-delete py312
