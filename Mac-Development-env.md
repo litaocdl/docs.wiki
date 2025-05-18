@@ -26,7 +26,8 @@ brew install bash
     gnu-sed \
     gnu-tar \
     pandoc \
-    zlib 
+    zlib \
+    pinentry-mac
 
 sign git
 https://www.merikan.com/2019/05/how-to-sign-git-commits/
