@@ -3,6 +3,8 @@
 2. item2 and oh-my-zsh
 
 https://ohmyz.sh/
+config and theme:
+https://linuxhandbook.com/zsh/
 
 3. install application using brew
 
