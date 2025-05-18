@@ -3,8 +3,8 @@
 2. item2 and oh-my-zsh
 
 https://ohmyz.sh/
-config and theme:
-https://linuxhandbook.com/zsh/
+config and theme:  
+https://github.com/romkatv/powerlevel10k
 
 3. install application using brew
 
