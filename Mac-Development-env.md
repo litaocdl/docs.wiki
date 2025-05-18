@@ -4,15 +4,17 @@
 
 https://ohmyz.sh/
 
-3. brew install bash
+3. install application using brew
+
+brew install bash
 - make sure bash is v5.0 and above
 
-4. brew install go \
+   brew install go \
    kind \
    golangci/tap/golangci-lint \
    goreleaser
 
-5. brew install jq \
+   brew install jq \
     yq \ 
     make \
     coreutils \
@@ -26,14 +28,17 @@ https://ohmyz.sh/
     pandoc \
     zlib 
 
-6. docker tools
+sign git
+https://www.merikan.com/2019/05/how-to-sign-git-commits/
+
+4. docker tools
  - docker desktop
 install docker desktop 
 https://www.docker.com/
 https://kind.sigs.k8s.io/docs/user/quick-start/#settings-for-docker-desktop
 
 
-7. k8s tools
+5. k8s tools
 
  - kubectl 
 https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/ 
@@ -50,13 +55,13 @@ https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/
 
  
 
-8. installation tools
+6. installation tools
 
 - krew  https://krew.sigs.k8s.io/
 https://krew.sigs.k8s.io/docs/user-guide/setup/install/
 
 
-9. python 
+7. python 
 
 - install pyenv
 https://medium.com/marvelous-mlops/the-rightway-to-install-python-on-a-mac-f3146d9d9a32
