@@ -29,7 +29,8 @@ brew install bash
     gnu-tar \
     pandoc \
     zlib \
-    pinentry-mac
+    pinentry-mac \
+    qemu
 
 sign git
 https://www.merikan.com/2019/05/how-to-sign-git-commits/
